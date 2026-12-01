@@ -1,0 +1,1075 @@
+--------- beginning of main
+11-13 11:49:04.278  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07b0b8) locale list changing from [] to [en-US]
+11-13 11:49:04.279  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07cff8) locale list changing from [] to [en-US]
+11-13 11:49:04.280  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0817d8) locale list changing from [] to [en-US]
+11-13 11:49:04.280  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe080518) locale list changing from [] to [en-US]
+11-13 11:49:04.280  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07ef38) locale list changing from [] to [en-US]
+11-13 11:49:04.281  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe080b58) locale list changing from [] to [en-US]
+11-13 11:49:04.282  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07d638) locale list changing from [] to [en-US]
+11-13 11:49:04.282  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07bd38) locale list changing from [] to [en-US]
+11-13 11:49:04.282  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07c698) locale list changing from [] to [en-US]
+11-13 11:49:04.283  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07b3d8) locale list changing from [] to [en-US]
+11-13 11:49:04.283  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07d958) locale list changing from [] to [en-US]
+11-13 11:49:04.284  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07dc78) locale list changing from [] to [en-US]
+11-13 11:49:04.284  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07b6f8) locale list changing from [] to [en-US]
+11-13 11:49:04.284  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0784f8) locale list changing from [] to [en-US]
+11-13 11:49:04.285  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe079ad8) locale list changing from [] to [en-US]
+11-13 11:49:04.286  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe077558) locale list changing from [] to [en-US]
+11-13 11:49:04.287  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe080838) locale list changing from [] to [en-US]
+11-13 11:49:04.287  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe079498) locale list changing from [] to [en-US]
+11-13 11:49:04.288  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe074358) locale list changing from [] to [en-US]
+11-13 11:49:04.288  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe074038) locale list changing from [] to [en-US]
+11-13 11:49:04.288  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe076bf8) locale list changing from [] to [en-US]
+11-13 11:49:04.289  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe072d78) locale list changing from [] to [en-US]
+11-13 11:49:04.290  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0797b8) locale list changing from [] to [en-US]
+11-13 11:49:04.290  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe076298) locale list changing from [] to [en-US]
+11-13 11:49:04.290  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe075938) locale list changing from [] to [en-US]
+11-13 11:49:04.290  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0733b8) locale list changing from [] to [en-US]
+11-13 11:49:04.291  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe075618) locale list changing from [] to [en-US]
+11-13 11:49:04.291  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0765b8) locale list changing from [] to [en-US]
+11-13 11:49:04.292  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe074fd8) locale list changing from [] to [en-US]
+11-13 11:49:04.292  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe073d18) locale list changing from [] to [en-US]
+11-13 11:49:04.293  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07a118) locale list changing from [] to [en-US]
+11-13 11:49:04.293  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe075f78) locale list changing from [] to [en-US]
+11-13 11:49:04.294  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe074678) locale list changing from [] to [en-US]
+11-13 11:49:04.294  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe072738) locale list changing from [] to [en-US]
+11-13 11:49:04.294  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe074998) locale list changing from [] to [en-US]
+11-13 11:49:04.295  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe077b98) locale list changing from [] to [en-US]
+11-13 11:49:04.296  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe071158) locale list changing from [] to [en-US]
+11-13 11:49:04.297  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06d5f8) locale list changing from [] to [en-US]
+11-13 11:49:04.298  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06d918) locale list changing from [] to [en-US]
+11-13 11:49:04.298  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe069778) locale list changing from [] to [en-US]
+11-13 11:49:04.298  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe071798) locale list changing from [] to [en-US]
+11-13 11:49:04.299  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0652b8) locale list changing from [] to [en-US]
+11-13 11:49:04.299  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe05b998) locale list changing from [] to [en-US]
+11-13 11:49:04.300  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe066578) locale list changing from [] to [en-US]
+11-13 11:49:04.300  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe05c938) locale list changing from [] to [en-US]
+11-13 11:49:04.301  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0684b8) locale list changing from [] to [en-US]
+11-13 11:49:04.301  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe069db8) locale list changing from [] to [en-US]
+11-13 11:49:04.302  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0658f8) locale list changing from [] to [en-US]
+11-13 11:49:04.302  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe066ed8) locale list changing from [] to [en-US]
+11-13 11:49:04.303  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe067838) locale list changing from [] to [en-US]
+11-13 11:49:04.303  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06a3f8) locale list changing from [] to [en-US]
+11-13 11:49:04.304  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe062d38) locale list changing from [] to [en-US]
+11-13 11:49:04.304  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe069138) locale list changing from [] to [en-US]
+11-13 11:49:04.304  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe069458) locale list changing from [] to [en-US]
+11-13 11:49:04.305  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe063058) locale list changing from [] to [en-US]
+11-13 11:49:04.305  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe066bb8) locale list changing from [] to [en-US]
+11-13 11:49:04.306  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe065c18) locale list changing from [] to [en-US]
+11-13 11:49:04.306  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe064958) locale list changing from [] to [en-US]
+11-13 11:49:04.307  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe063cd8) locale list changing from [] to [en-US]
+11-13 11:49:04.307  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe064638) locale list changing from [] to [en-US]
+11-13 11:49:04.308  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06c978) locale list changing from [] to [en-US]
+11-13 11:49:04.308  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06e8b8) locale list changing from [] to [en-US]
+11-13 11:49:04.308  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06fe98) locale list changing from [] to [en-US]
+11-13 11:49:04.309  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06ebd8) locale list changing from [] to [en-US]
+11-13 11:49:04.309  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe066258) locale list changing from [] to [en-US]
+11-13 11:49:04.309  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06cc98) locale list changing from [] to [en-US]
+11-13 11:49:04.310  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06ad58) locale list changing from [] to [en-US]
+11-13 11:49:04.310  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06f218) locale list changing from [] to [en-US]
+11-13 11:49:04.310  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0701b8) locale list changing from [] to [en-US]
+11-13 11:49:04.311  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06fb78) locale list changing from [] to [en-US]
+11-13 11:49:04.311  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06d2d8) locale list changing from [] to [en-US]
+11-13 11:49:04.311  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06b6b8) locale list changing from [] to [en-US]
+11-13 11:49:04.312  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe071ab8) locale list changing from [] to [en-US]
+11-13 11:49:04.312  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe071478) locale list changing from [] to [en-US]
+11-13 11:49:04.312  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06c658) locale list changing from [] to [en-US]
+11-13 11:49:04.313  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06eef8) locale list changing from [] to [en-US]
+11-13 11:49:04.313  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06b078) locale list changing from [] to [en-US]
+11-13 11:49:04.313  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06e278) locale list changing from [] to [en-US]
+11-13 11:49:04.313  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe070b18) locale list changing from [] to [en-US]
+11-13 11:49:04.314  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06f858) locale list changing from [] to [en-US]
+11-13 11:49:04.314  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe071dd8) locale list changing from [] to [en-US]
+11-13 11:49:04.314  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06aa38) locale list changing from [] to [en-US]
+11-13 11:49:04.315  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06df58) locale list changing from [] to [en-US]
+11-13 11:49:04.315  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0720f8) locale list changing from [] to [en-US]
+11-13 11:49:04.316  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe06cfb8) locale list changing from [] to [en-US]
+11-13 11:49:04.316  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07e5d8) locale list changing from [] to [en-US]
+11-13 11:49:04.317  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07ccd8) locale list changing from [] to [en-US]
+11-13 11:49:04.317  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07c378) locale list changing from [] to [en-US]
+11-13 11:49:04.317  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07c058) locale list changing from [] to [en-US]
+11-13 11:49:04.318  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07a438) locale list changing from [] to [en-US]
+11-13 11:49:04.318  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe081198) locale list changing from [] to [en-US]
+11-13 11:49:04.319  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07f898) locale list changing from [] to [en-US]
+11-13 11:49:04.319  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07e8f8) locale list changing from [] to [en-US]
+11-13 11:49:04.320  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe081af8) locale list changing from [] to [en-US]
+11-13 11:49:04.320  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07df98) locale list changing from [] to [en-US]
+11-13 11:49:04.320  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0801f8) locale list changing from [] to [en-US]
+11-13 11:49:04.321  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07e2b8) locale list changing from [] to [en-US]
+11-13 11:49:04.321  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0897f8) locale list changing from [] to [en-US]
+11-13 11:49:04.322  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe087278) locale list changing from [] to [en-US]
+11-13 11:49:04.322  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0833f8) locale list changing from [] to [en-US]
+11-13 11:49:04.323  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe088218) locale list changing from [] to [en-US]
+11-13 11:49:04.324  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe082db8) locale list changing from [] to [en-US]
+11-13 11:49:04.325  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe086f58) locale list changing from [] to [en-US]
+11-13 11:49:04.325  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe084cf8) locale list changing from [] to [en-US]
+11-13 11:49:04.326  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe085978) locale list changing from [] to [en-US]
+11-13 11:49:04.326  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0878b8) locale list changing from [] to [en-US]
+11-13 11:49:04.327  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0894d8) locale list changing from [] to [en-US]
+11-13 11:49:04.327  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe086918) locale list changing from [] to [en-US]
+11-13 11:49:04.328  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe084398) locale list changing from [] to [en-US]
+11-13 11:49:04.328  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe085fb8) locale list changing from [] to [en-US]
+11-13 11:49:04.328  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe082a98) locale list changing from [] to [en-US]
+11-13 11:49:04.345  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe082a98) locale list changing from [] to [en-US]
+11-13 11:49:04.346  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe085fb8) locale list changing from [] to [en-US]
+11-13 11:49:04.346  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe086918) locale list changing from [] to [en-US]
+11-13 11:49:04.346  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe082458) locale list changing from [] to [en-US]
+11-13 11:49:04.347  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0878b8) locale list changing from [] to [en-US]
+11-13 11:49:04.348  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0894d8) locale list changing from [] to [en-US]
+11-13 11:49:04.348  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe086f58) locale list changing from [] to [en-US]
+11-13 11:49:04.349  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe084cf8) locale list changing from [] to [en-US]
+11-13 11:49:04.350  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe088858) locale list changing from [] to [en-US]
+11-13 11:49:04.350  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe088538) locale list changing from [] to [en-US]
+11-13 11:49:04.351  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0833f8) locale list changing from [] to [en-US]
+11-13 11:49:04.351  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe088218) locale list changing from [] to [en-US]
+11-13 11:49:04.351  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe07d318) locale list changing from [] to [en-US]
+11-13 11:49:04.352  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe085338) locale list changing from [] to [en-US]
+11-13 11:49:04.352  1470  1555 I .apps.wellbeing: AssetManager2(0x754cbe0897f8) locale list changing from [] to [en-US]
+11-13 11:49:04.354  1445  1445 I NativeLibHelper: NativeLibHelper.loadLibrary():162 Loaded native library:integrated_shared_object (result=true)
+11-13 11:49:04.355  1445  1445 I StylusModule: StylusModule.onUpdateToolType():801 Update tool type = 0
+--------- beginning of system
+11-13 11:49:04.360   702   731 D AutofillManagerService: Close system dialogs
+11-13 11:49:04.361   702   861 V WifiDialogManager: Received action: android.intent.action.CLOSE_SYSTEM_DIALOGS
+11-13 11:49:04.361   702   861 V WifiDialogManager: ACTION_CLOSE_SYSTEM_DIALOGS received, cancelling all legacy dialogs.
+11-13 11:49:04.362   964   964 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+11-13 11:49:04.414   702  1947 W ActivityTaskManager: callingPackage for (uid=2000, pid=3464) has no WPC
+11-13 11:49:04.415   702  1947 I system_server: AssetManager2(0x754cbe08ef78) locale list changing from [] to [en-US]
+11-13 11:49:04.415   702  1947 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10216, packageName = null, attributionTag = null, token = android.os.Binder@49ee6f3, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-13 11:49:04.415   702  1947 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+11-13 11:49:04.415   702  1947 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+11-13 11:49:04.415   702  1947 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+11-13 11:49:04.415   702  1947 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+11-13 11:49:04.416   702  1947 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+11-13 11:49:04.419   964  1129 I ndroid.systemui: AssetManager2(0x754cbe0701b8) locale list changing from [] to [en-US]
+11-13 11:49:04.419   702  1947 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=poc.cve58837/.MainActivity (has extras)} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+11-13 11:49:04.420   702   734 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10216, packageName = null, attributionTag = null, token = android.os.Binder@49ee6f3, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-13 11:49:04.420   702  1944 D CompatChangeReporter: Compat change id reported: 377864165; UID 10216; state: ENABLED
+11-13 11:49:04.422   964  1022 V WindowManagerShell: Transition requested (#10): android.os.BinderProxy@d0a72fa TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=34 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=poc.cve58837/.MainActivity } baseActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} topActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} origActivity=null realActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} numActivities=1 lastActiveTime=40670 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@3d750ab} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{c83a308 poc.cve58837.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(359, 800 - 1081, 2240) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1440, 3040) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 10 }
+11-13 11:49:04.422   964  1022 D ShellSplitScreen: logExit: no-op, mLoggerSessionId is null
+11-13 11:49:04.425   964  1130 W HWUI    : Image decoding logging dropped!
+11-13 11:49:04.426   488   550 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.06ms>
+11-13 11:49:04.426   488   550 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.01ms>
+11-13 11:49:04.426   488   550 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.02ms>
+11-13 11:49:04.426   488   550 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.01ms>
+11-13 11:49:04.427   964  1130 D SplashScreenView: Build android.window.SplashScreenView{d58fd95 V.E...... ......ID 0,0-0,0}
+11-13 11:49:04.427   964  1130 D SplashScreenView: Icon: view: android.widget.ImageView{2658eaa V.ED..... ......I. 0,0-0,0 #1020542 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@831ba9b size: 560
+11-13 11:49:04.427   964  1130 D SplashScreenView: Branding: view: android.view.View{2e9de38 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+11-13 11:49:04.428   491   491 D Zygote  : Forked child process 3468
+11-13 11:49:04.429   702   741 I ActivityManager: Start proc 3468:poc.cve58837/u0a216 for next-top-activity {poc.cve58837/poc.cve58837.MainActivity}
+11-13 11:49:04.430   702   741 I ActivityManager: ProcessObserver broadcast disabled
+11-13 11:49:04.438   564   564 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-13 11:49:04.440  1713  1713 I avrd    : (REDACTED) Starting %s background task %s.
+11-13 11:49:04.443  3468  3468 I poc.cve58837: Late-enabling -Xcheck:jni
+11-13 11:49:04.446  1713  2210 W acte    : Account id is not cached
+11-13 11:49:04.450  1681  1939 I Authzen : [DeviceStateSyncManager] The server is in sync with current state. Nothing to do
+11-13 11:49:04.451  1713  1962 I aukg    : Using pair HTTP connection
+11-13 11:49:04.451   702   861 D WifiConfigStore: Writing to stores completed in 13 ms.
+11-13 11:49:04.451   702  1944 I WifiService: getWifiEnabledState uid=10147 state=3
+11-13 11:49:04.452  1713  2552 I abhp    : [Upload] Connected
+11-13 11:49:04.454  1713  2142 W dncx    : Upload request without a content type.
+11-13 11:49:04.455  1713  1713 E rdv     : onError
+11-13 11:49:04.455  1713  1713 E rdv     : afvv: errorCode: 65561, engine: 2
+11-13 11:49:04.455  1713  1713 E rdv     : 	at auki.a(PG:23)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at abhl.hv(PG:13)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at fyqd.e(PG:9)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at ahbi.d(PG:154)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at ahbi.iW(PG:26)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at abhm.c(PG:102)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at abhn.run(PG:1)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at aggv.run(PG:20)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at aght.run(PG:3)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at aght.run(PG:3)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at java.lang.Thread.run(Thread.java:1119)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at aggj.run(PG:42)
+11-13 11:49:04.455  1713  1713 E rdv     : Caused by: afvx: errorCode: 65586, engine: 2
+11-13 11:49:04.455  1713  1713 E rdv     : 	at abhl.hv(PG:6)
+11-13 11:49:04.455  1713  1713 E rdv     : 	... 14 more
+11-13 11:49:04.455  1713  1713 E rdv     : Caused by: afvt: errorCode: 401, engine: 2
+11-13 11:49:04.455  1713  1713 E rdv     : 	at rds.b(PG:30)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at abii.hJ(PG:11)
+11-13 11:49:04.455  1713  1713 E rdv     : 	at ahbi.d(PG:129)
+11-13 11:49:04.455  1713  1713 E rdv     : 	... 12 more
+11-13 11:49:04.458  1713  2552 I aukg    : Using pair HTTP connection
+11-13 11:49:04.458  3468  3468 I poc.cve58837: Using CollectorTypeCMC GC.
+11-13 11:49:04.459  1713  2498 I abhp    : [Upload] Connected
+11-13 11:49:04.459  3468  3468 W poc.cve58837: Unexpected CPU variant for x86: x86_64.
+11-13 11:49:04.459  3468  3468 W poc.cve58837: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+11-13 11:49:04.460  1713  1713 W qrh     : Failed to sync device settings.
+11-13 11:49:04.460  1713  1713 I qrh     : Retrying to sync device settings.
+11-13 11:49:04.461  1713  2210 W dnfi    : (REDACTED) Failed to get connectivityLock in %d ms
+11-13 11:49:04.461  1713  2210 W dncx    : Upload request without a content type.
+11-13 11:49:04.462  1713  1713 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=30000, deadline=30000). The functional constraints are not likely to be satisfied when the job runs.
+11-13 11:49:04.463   702  1508 I WifiService: getWifiEnabledState uid=10147 state=3
+11-13 11:49:04.463   702  1508 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=30000, deadline=30000). The functional constraints are not likely to be satisfied when the job runs.
+11-13 11:49:04.463   702  1508 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=30000, deadline=30000). The functional constraints are not likely to be satisfied when the job runs.
+11-13 11:49:04.464   573   592 I adbd    : jdwp connection from 3468
+11-13 11:49:04.466   702  1508 W JobScheduler: Job didn't exist in JobStore: 78d30fc #u0a147/-353 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+11-13 11:49:04.468  3468  3468 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-13 11:49:04.478   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:04.478   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:04.497  3468  3468 D nativeloader: Configuring clns-9 for other apk /data/app/~~8lRhjgcha2dMDGV7Cg9Qeg==/poc.cve58837-TX5TDEtU7HYfrDsamWJb0A==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~8lRhjgcha2dMDGV7Cg9Qeg==/poc.cve58837-TX5TDEtU7HYfrDsamWJb0A==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/poc.cve58837
+11-13 11:49:04.499  3468  3468 I poc.cve58837: AssetManager2(0x754cbe061d98) locale list changing from [] to [en-US]
+11-13 11:49:04.502  3468  3468 V GraphicsEnvironment: Currently set values for:
+11-13 11:49:04.502  3468  3468 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+11-13 11:49:04.502  3468  3468 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+11-13 11:49:04.502  3468  3468 V GraphicsEnvironment: poc.cve58837 is not listed in per-application setting
+11-13 11:49:04.502  3468  3468 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+11-13 11:49:04.502  3468  3468 V GraphicsEnvironment: poc.cve58837 is not listed in ANGLE allowlist or settings, returning default
+11-13 11:49:04.502  3468  3468 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+11-13 11:49:04.621   564   830 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-13 11:49:04.622  1076  1076 W SplitSelectStateCtor: Missing session instanceIds
+11-13 11:49:04.622  1076  1076 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+11-13 11:49:04.623   702  1955 I AppsFilter: interaction: PackageSetting{fb47e01 lab.cve58865.patched/10224} -> PackageSetting{6b29cac poc.cve58837/10216} BLOCKED
+11-13 11:49:04.623   702  1955 I AppsFilter: interaction: PackageSetting{7525ee7 poc.cve58837.sdksandbox/10221} -> PackageSetting{6b29cac poc.cve58837/10216} BLOCKED
+11-13 11:49:04.623   702  1955 I AppsFilter: interaction: PackageSetting{4a6fa94 com.android.microdroid.empty_payload/10201} -> PackageSetting{6b29cac poc.cve58837/10216} BLOCKED
+11-13 11:49:04.623   702  1955 I AppsFilter: interaction: PackageSetting{de9f93d lab.cve58865.vuln/10220} -> PackageSetting{6b29cac poc.cve58837/10216} BLOCKED
+11-13 11:49:04.623   702  1955 I AppsFilter: interaction: PackageSetting{8bde532 lab.cve28650/10217} -> PackageSetting{6b29cac poc.cve58837/10216} BLOCKED
+11-13 11:49:04.623   702  1955 I AppsFilter: interaction: PackageSetting{b5c0283 lab.cve58865.vuln.test/10225} -> PackageSetting{6b29cac poc.cve58837/10216} BLOCKED
+11-13 11:49:04.623   702  1955 I AppsFilter: interaction: PackageSetting{3432c00 lab.cve28650.victim/10218} -> PackageSetting{6b29cac poc.cve58837/10216} BLOCKED
+11-13 11:49:04.624   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:04.625   702   893 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+11-13 11:49:04.625   964  1022 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=false, height=704
+11-13 11:49:04.626   702   893 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10216 package poc.cve58837 isStopped false
+11-13 11:49:04.626   702  1955 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+11-13 11:49:04.631  3468  3482 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+11-13 11:49:04.635   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:04.637   964  1602 V WindowManagerShell: onTransitionReady(transaction=3015067042157)
+11-13 11:49:04.637   702   731 V WindowManager: Sent Transition (#10) createdAt=11-13 11:49:04.415 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=34 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=poc.cve58837/.MainActivity } baseActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} topActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} origActivity=null realActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} numActivities=1 lastActiveTime=40670 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{5917de5 Task{2445da1 #34 type=standard A=10216:poc.cve58837}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{76c90ba poc.cve58837.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(359, 800 - 1081, 2240) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1440, 3040) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 10 }
+11-13 11:49:04.637   702   731 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+11-13 11:49:04.637   964  1022 V WindowManagerShell: onTransitionReady (#10) android.os.BinderProxy@d0a72fa: {id=10 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+11-13 11:49:04.637   964  1022 V WindowManagerShell:         {m=OPEN f=NONE leash=Surface(name=Task=34)/@0x30f8c6f sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:04.637   964  1022 V WindowManagerShell:         {m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x742cd7c sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:04.637   964  1022 V WindowManagerShell:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4e77332 showWhenLocked=false})/@0xbf57605 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0}
+11-13 11:49:04.637   964  1022 V WindowManagerShell:     ]}
+11-13 11:49:04.637   702   731 V WindowManager:     info={id=10 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+11-13 11:49:04.637   702   731 V WindowManager:         {WCT{RemoteToken{5917de5 Task{2445da1 #34 type=standard A=10216:poc.cve58837}}} m=OPEN f=NONE leash=Surface(name=Task=34)/@0xb67994f sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:04.637   702   731 V WindowManager:         {WCT{RemoteToken{72e7b6b Task{b76550d #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x229a7ae sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:04.637   702   731 V WindowManager:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4e77332 showWhenLocked=false})/@0x4918829 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0}
+11-13 11:49:04.637   702   731 V WindowManager:     ]}
+11-13 11:49:04.637  3468  3468 I poc.cve58837: AssetManager2(0x754cbe05c938) locale list changing from [] to [en-US]
+11-13 11:49:04.638   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:04.638   702   795 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-13 11:49:04.638   702   795 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-13 11:49:04.638   702   795 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-13 11:49:04.638   702   795 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-13 11:49:04.638   702   795 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-13 11:49:04.639   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:04.640   964  1022 V WindowManagerShell: Playing animation for (#10) android.os.BinderProxy@d0a72fa@0
+11-13 11:49:04.640   964  1022 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+11-13 11:49:04.640   964  1022 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=10 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=34)/@0x30f8c6f sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x742cd7c sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4e77332 showWhenLocked=false})/@0xbf57605 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0}]}
+11-13 11:49:04.640   964  1022 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@db2808b windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@ead4568, appThread = android.app.IApplicationThread$Stub$Proxy@15c6d81, debugName = overlayBackTransition }}
+11-13 11:49:04.641   964  1022 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7e1e26, appThread = android.app.IApplicationThread$Stub$Proxy@a469a67, debugName = LauncherToDream }}
+11-13 11:49:04.641   964  1022 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5c55014, appThread = android.app.IApplicationThread$Stub$Proxy@6e160bd, debugName = QuickstepLaunchHome }}
+11-13 11:49:04.641   964  1022 V WindowManagerShell:  Delegate animation for (#10) to null
+11-13 11:49:04.641   964  1022 V WindowManagerShell: start default transition animation, info = {id=10 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=34)/@0x30f8c6f sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x742cd7c sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4e77332 showWhenLocked=false})/@0xbf57605 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0}]}
+11-13 11:49:04.641  3468  3468 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+11-13 11:49:04.642   964  1022 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@3b15980 animAttr=0x13 type=OPEN isEntrance=false
+11-13 11:49:04.643   964  1022 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@9928dac animAttr=0x12 type=OPEN isEntrance=true
+11-13 11:49:04.643   964  1022 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@931a8b3
+11-13 11:49:04.645   268   279 I keystore2: system/security/keystore2/watchdog/src/lib.rs:377 - Watchdog thread idle -> terminating. Have a great day.
+11-13 11:49:04.656  1520  1520 W MediaProvider: WorkProfileOwnerApps cache is empty
+11-13 11:49:04.656  3468  3468 D CompatChangeReporter: Compat change id reported: 376561342; UID 10216; state: ENABLED
+11-13 11:49:04.656  1520  1520 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@7f5144a[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+11-13 11:49:04.656  1520  1520 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@7f5144a[Locked by thread main]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+11-13 11:49:04.656  1520  1520 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@7f5144a[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+11-13 11:49:04.660  1549  1549 I faht    : (REDACTED) O received %s
+11-13 11:49:04.662  3468  3468 D CompatChangeReporter: Compat change id reported: 377864165; UID 10216; state: ENABLED
+11-13 11:49:04.663  3468  3468 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+11-13 11:49:04.670  1549  1549 I faht    : (REDACTED) O received %s
+11-13 11:49:04.679  3468  3468 W HWUI    : Unknown dataspace 0
+--------- beginning of kernel
+11-13 11:49:04.667     0     0 I servicemanager: Caller(pid=3468,uid=10216,sid=u:r:untrusted_app:s0:c216,c256,c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+11-13 11:49:04.669     0     0 I servicemanager: Caller(pid=3468,uid=10216,sid=u:r:untrusted_app:s0:c216,c256,c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+11-13 11:49:04.672     0     0 I servicemanager: Caller(pid=3468,uid=10216,sid=u:r:untrusted_app:s0:c216,c256,c512,c768) Found mapper/ranchu in device VINTF manifest.
+11-13 11:49:04.693  1549  1549 I faht    : (REDACTED) O received %s
+11-13 11:49:04.717  3468  3482 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+11-13 11:49:04.717  3468  3482 I EGL_emulation: Opening libGLESv2_emulation.so
+11-13 11:49:04.717   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:04.720   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:04.720   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10167} in 5ms
+11-13 11:49:04.721   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:04.721  3468  3482 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-13 11:49:04.725   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:04.725   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20167} in 5ms
+11-13 11:49:04.726   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:04.730   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:04.732   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10166} in 6ms
+11-13 11:49:04.736   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:04.736   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:04.736   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20166} in 4ms
+11-13 11:49:04.739  1713  2398 W achh    : Abort, client detached.
+11-13 11:49:04.739  1713  2398 W achh    : Abort, client detached.
+11-13 11:49:04.747  1713  2398 W achh    : Abort, client detached.
+11-13 11:49:04.749  1265  3429 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_REMOVED [CONTEXT service_id=17 ]
+11-13 11:49:04.750  1265  3489 I ProximityAuth: [RecentAppsMediator] Package added: (user=UserHandle{0}) poc.cve58837
+11-13 11:49:04.757   702  1941 D CoreBackPreview: Window{e95a53c u0 poc.cve58837/poc.cve58837.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c87d641, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+11-13 11:49:04.761  1265  3429 I FontLog : Package poc.cve58837 has no metadata [CONTEXT service_id=132 ]
+11-13 11:49:04.772  1265  3489 W HWUI    : Image decoding logging dropped!
+11-13 11:49:04.775   564   830 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10216 pid=0
+11-13 11:49:04.775   564   830 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10216 => denied (54 us)
+11-13 11:49:04.776   564   830 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10216 pid=0
+11-13 11:49:04.776   564   830 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10216 => denied (633 us)
+11-13 11:49:04.776   564   830 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10216 pid=0
+11-13 11:49:04.776   564   830 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10216 => denied (127 us)
+11-13 11:49:04.776   564   832 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10216 pid=3468
+11-13 11:49:04.776   564   832 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10216 => denied (467 us)
+11-13 11:49:04.787  1681  3417 I Auth    : [SupervisedAccountIntentOperationV2] onHandleIntent: android.intent.action.PACKAGE_ADDED [CONTEXT service_id=42 ]
+11-13 11:49:04.843  1681  3494 W SQLiteLog: (28) double-quoted string literal: "poc.cve58837"
+11-13 11:49:04.941   964  1022 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#10) android.os.BinderProxy@d0a72fa@0
+11-13 11:49:04.942   702   731 V WindowManager: Finish Transition (#10): created at 11-13 11:49:04.415 collect-started=0.013ms request-sent=3.831ms started=7.231ms ready=219.432ms sent=220.765ms commit=18.929ms finished=526.108ms
+11-13 11:49:04.944  1076  1076 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-13 11:49:04.945   964  1022 V WindowManagerShell: Track 0 became idle
+11-13 11:49:04.945   964  1022 V WindowManagerShell: All active transition animations finished
+11-13 11:49:04.956  1076  1076 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+11-13 11:49:05.026   702  1944 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10216 pid=0
+11-13 11:49:05.026   702  1944 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10216 => denied (102 us)
+11-13 11:49:05.026   702  1944 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10216 pid=0
+11-13 11:49:05.026   702  1944 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10216 => denied (107 us)
+11-13 11:49:05.026   702  1944 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10216 pid=0
+11-13 11:49:05.026   702  1944 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10216 => denied (14 us)
+11-13 11:49:05.028   702   731 I ActivityTaskManager: Displayed poc.cve58837/.MainActivity for user 0: +613ms
+11-13 11:49:05.032  1076  1076 D BaseDepthController: setSurface:
+11-13 11:49:05.032  1076  1076 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+11-13 11:49:05.032  1076  1076 D BaseDepthController: 	mBaseSurface: null
+11-13 11:49:05.032  1076  1076 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+11-13 11:49:05.032  1076  1076 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+11-13 11:49:05.032  1076  1076 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:4)
+11-13 11:49:05.032  1076  1076 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:1)
+11-13 11:49:05.032  1076  1076 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:34)
+11-13 11:49:05.034  1076  1076 D StatsLog: LAUNCHER_ONSTOP
+11-13 11:49:05.034   702  1944 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+11-13 11:49:05.035  1076  1076 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+11-13 11:49:05.042   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:05.071   702   824 I ImeTracker: poc.cve58837:b40f2f4d: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-13 11:49:05.076  1445  1445 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+11-13 11:49:05.077  1445  1445 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-13 11:49:05.077   702  1023 I ImeTracker: system_server:7e8b3443: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-13 11:49:05.078  1445  1445 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=poc.cve58837, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: EmojiCompatManager.getEmojiCompatIfLoaded():343 EmojiCompat.init() was never called.
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: java.lang.IllegalStateException: EmojiCompat is not initialized. Please call EmojiCompat.init() first
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at asx.p(PG:6)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at axb.b(PG:13)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at jnr.b(PG:2)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at jnr.c(PG:4)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at jnr.f(PG:3)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at jnx.c(PG:3)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at kif.cz(PG:47)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at lhl.run(PG:1025)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at jaf.execute(PG:12)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at nco.v(PG:13)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at lhn.m(PG:96)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at lhn.k(PG:25)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at kgn.onStartInput(PG:250)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3521)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.startInput(InputMethodService.java:879)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:908)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at android.os.Looper.loopOnce(Looper.java:248)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at android.os.Looper.loop(Looper.java:338)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at java.lang.reflect.Method.invoke(Native Method)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+11-13 11:49:05.079  1445  1445 I EmojiCompatManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+11-13 11:49:05.079   702   734 I ImeTracker: system_server:7e8b3443: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-13 11:49:05.079  1445  1445 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-13 11:49:05.079   702  1023 W PackageConfigPersister: App-specific configuration not found for packageName: poc.cve58837 and userId: 0
+11-13 11:49:05.084  3468  3468 D InsetsController: hide(ime(), fromIme=false)
+11-13 11:49:05.084  3468  3468 I ImeTracker: poc.cve58837:b40f2f4d: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-13 11:49:05.088  1681  1681 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.audit.service.START xflg=0x4 pkg=com.google.android.gms }
+11-13 11:49:05.108  3468  3473 I poc.cve58837: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+11-13 11:49:05.154   702  1023 E AppOps  : attributionTag VCN not declared in manifest of android
+11-13 11:49:05.169  3468  3468 I CVE58837: TEST_SCHEDULED delayMs=5000 backgroundMode=true
+11-13 11:49:05.414   488   550 I netd    : tetherGetStats() -> {[]} <0.28ms>
+11-13 11:49:05.420   702  1944 I ActivityTaskManager: moveTaskToBack: Task{2445da1 #34 type=standard A=10216:poc.cve58837}
+11-13 11:49:05.423   964  1022 V WindowManagerShell: Transition requested (#11): android.os.BinderProxy@10f32d TransitionRequestInfo { type = TO_BACK, triggerTask = TaskInfo{userId=0 taskId=34 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=poc.cve58837/.MainActivity } baseActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} topActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} origActivity=null realActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} numActivities=1 lastActiveTime=40879 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@31d7062} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{992e5f3 poc.cve58837.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(359, 800 - 1081, 2240) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1440, 3040) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 11 }
+11-13 11:49:05.424   564   832 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-13 11:49:05.425  1076  1076 D ViewRootImpl: Skipping stats log for color mode
+11-13 11:49:05.425   702  1947 I AppWidgetServiceImpl: startListening() 0
+11-13 11:49:05.425  3468  3468 I CVE58837: MOVED_TO_BACKGROUND result=true
+11-13 11:49:05.428   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:05.428   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:05.428   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:05.439   564   564 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-13 11:49:05.439  1076  1076 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+11-13 11:49:05.442  1076  1076 D BaseDepthController: setSurface:
+11-13 11:49:05.442  1076  1076 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+11-13 11:49:05.442  1076  1076 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x22ee8ca
+11-13 11:49:05.476  1076  1076 D StatsLog: LAUNCHER_ONRESUME
+11-13 11:49:05.476   964  1022 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=true, height=704
+11-13 11:49:05.478  1076  1137 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+11-13 11:49:05.478  1076  1076 I NotificationListener: Handling notification state refresh for com.android.systemui#0
+11-13 11:49:05.478  1076  1076 I NotificationListener: Handling notification state refresh for android#0
+11-13 11:49:05.478   964  1368 V WindowManagerShell: onTransitionReady(transaction=3015067042189)
+11-13 11:49:05.479   964  1022 V WindowManagerShell: onTransitionReady (#11) android.os.BinderProxy@10f32d: {id=11 t=TO_BACK f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+11-13 11:49:05.479   964  1022 V WindowManagerShell:         {m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xec0563c sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:05.479   964  1022 V WindowManagerShell:         {m=TO_BACK f=NONE leash=Surface(name=Task=34)/@0x932fc5 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:05.479   964  1022 V WindowManagerShell:         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4e77332 showWhenLocked=false})/@0xe978d1a sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0}
+11-13 11:49:05.479   964  1022 V WindowManagerShell:     ]}
+11-13 11:49:05.479   964  1022 V WindowManagerShell: Playing animation for (#11) android.os.BinderProxy@10f32d@0
+11-13 11:49:05.479   964  1022 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+11-13 11:49:05.479   964  1022 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=11 t=TO_BACK f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xec0563c sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},{m=TO_BACK f=NONE leash=Surface(name=Task=34)/@0x932fc5 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},{m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4e77332 showWhenLocked=false})/@0xe978d1a sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0}]}
+11-13 11:49:05.480   964  1022 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@db2808b windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@ead4568, appThread = android.app.IApplicationThread$Stub$Proxy@15c6d81, debugName = overlayBackTransition }}
+11-13 11:49:05.480   964  1022 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7e1e26, appThread = android.app.IApplicationThread$Stub$Proxy@a469a67, debugName = LauncherToDream }}
+11-13 11:49:05.480   964  1022 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5c55014, appThread = android.app.IApplicationThread$Stub$Proxy@6e160bd, debugName = QuickstepLaunchHome }}
+11-13 11:49:05.480   964  1022 D RemoteTransitionHandler: Found filterPair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5c55014, appThread = android.app.IApplicationThread$Stub$Proxy@6e160bd, debugName = QuickstepLaunchHome }}
+11-13 11:49:05.480   964  1022 V WindowManagerShell:  Delegate animation for (#11) to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5c55014, appThread = android.app.IApplicationThread$Stub$Proxy@6e160bd, debugName = QuickstepLaunchHome }
+11-13 11:49:05.483  1534  1633 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+11-13 11:49:05.483  1534  1633 I AiAiEcho: EchoTargets: 
+11-13 11:49:05.483  1534  1633 I AiAiEcho: Filtered by AiAi flag check: 
+11-13 11:49:05.483  1534  1633 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+11-13 11:49:05.483  1534  1633 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+11-13 11:49:05.483  1534  1633 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+11-13 11:49:05.489  1076  1076 D SsBaseTemplateCard: No text view can be set up
+11-13 11:49:05.489  1076  1076 D SsBaseTemplateCard: Passed-in item info is null
+11-13 11:49:05.489  1076  1076 D SsBaseTemplateCard: Passed-in item info is null
+11-13 11:49:05.489  1076  1076 D SsBaseTemplateCard: Passed-in item info is null
+11-13 11:49:05.489  1076  1076 I SsBaseTemplateCard: Secondary card pane is null
+11-13 11:49:05.490  1076  1076 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+11-13 11:49:05.490  1076  1076 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:22)
+11-13 11:49:05.490  1076  1076 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:11)
+11-13 11:49:05.490  1076  1076 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:339)
+11-13 11:49:05.490  1076  1076 D b/311077782: LauncherAnimationRunner.setAnimation
+11-13 11:49:05.498  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.cast.firstparty.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+11-13 11:49:05.534   702   731 V WindowManager: Sent Transition (#11) createdAt=11-13 11:49:05.421 via request=TransitionRequestInfo { type = TO_BACK, triggerTask = TaskInfo{userId=0 taskId=34 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=poc.cve58837/.MainActivity } baseActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} topActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} origActivity=null realActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} numActivities=1 lastActiveTime=40879 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{5917de5 Task{2445da1 #34 type=standard A=10216:poc.cve58837}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{76c90ba poc.cve58837.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(359, 800 - 1081, 2240) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1440, 3040) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 11 }
+11-13 11:49:05.534   702   731 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+11-13 11:49:05.534   702   731 V WindowManager:     info={id=11 t=TO_BACK f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+11-13 11:49:05.534   702   731 V WindowManager:         {WCT{RemoteToken{72e7b6b Task{b76550d #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x229a7ae sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:05.534   702   731 V WindowManager:         {WCT{RemoteToken{5917de5 Task{2445da1 #34 type=standard A=10216:poc.cve58837}}} m=TO_BACK f=NONE leash=Surface(name=Task=34)/@0xb67994f sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:05.534   702   731 V WindowManager:         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4e77332 showWhenLocked=false})/@0x4918829 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0}
+11-13 11:49:05.534   702   731 V WindowManager:     ]}
+11-13 11:49:05.543   964  1022 V WindowManagerShell:  animated by com.android.wm.shell.transition.RemoteTransitionHandler@2d08627
+11-13 11:49:05.543   964  1022 W Looper  : Slow dispatch took 64ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@4d330d4 m=0
+11-13 11:49:05.543  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.nearby.uwb.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+11-13 11:49:05.590   702   824 I ImeTracker: com.google.android.apps.nexuslauncher:29d86dd7: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-13 11:49:05.592  1445  1445 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+11-13 11:49:05.593   702  1023 I ImeTracker: system_server:1d7b2525: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-13 11:49:05.593  1445  1445 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-13 11:49:05.593  1445  1445 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-13 11:49:05.593   702   734 I ImeTracker: system_server:1d7b2525: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: EmojiCompatManager.getEmojiCompatIfLoaded():343 EmojiCompat.init() was never called.
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: java.lang.IllegalStateException: EmojiCompat is not initialized. Please call EmojiCompat.init() first
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at asx.p(PG:6)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at axb.b(PG:13)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at jnr.b(PG:2)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at jnr.c(PG:4)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at jnr.f(PG:3)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at jnx.c(PG:3)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at kif.cz(PG:47)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at lhl.run(PG:1025)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at jaf.execute(PG:12)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at nco.v(PG:13)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at lhn.m(PG:96)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at lhn.k(PG:25)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at kgn.onStartInput(PG:250)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3521)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.startInput(InputMethodService.java:879)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:908)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at android.os.Looper.loopOnce(Looper.java:248)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at android.os.Looper.loop(Looper.java:338)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at java.lang.reflect.Method.invoke(Native Method)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+11-13 11:49:05.594  1445  1445 I EmojiCompatManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+11-13 11:49:05.596  1445  1445 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-13 11:49:05.596   702  1512 W PackageConfigPersister: App-specific configuration not found for packageName: com.google.android.apps.nexuslauncher and userId: 0
+11-13 11:49:05.624  1076  1076 D InsetsController: hide(ime(), fromIme=false)
+11-13 11:49:05.625  1076  1076 I ImeTracker: com.google.android.apps.nexuslauncher:29d86dd7: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-13 11:49:05.824  1076  1076 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+11-13 11:49:05.825   964  1022 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#11) android.os.BinderProxy@10f32d@0
+11-13 11:49:05.825   702   731 V WindowManager: Finish Transition (#11): created at 11-13 11:49:05.421 collect-started=0.2ms request-sent=0.299ms started=7.673ms ready=7.66ms sent=56.786ms commit=13.481ms finished=404.574ms
+11-13 11:49:05.826   964  1022 V WindowManagerShell: Track 0 became idle
+11-13 11:49:05.826   964  1022 V WindowManagerShell: All active transition animations finished
+11-13 11:49:05.826  3468  3468 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-13 11:49:05.834   702  3505 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+11-13 11:49:05.834   702  3505 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+11-13 11:49:05.835   702  3505 I EGL_emulation: Opening libGLESv2_emulation.so
+11-13 11:49:05.838   702  3505 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-13 11:49:05.874   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:05.875   702   861 D WifiClientModeImpl[11500:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+11-13 11:49:05.875   702   861 D WifiDataStall: tx tput in kbps: 11000
+11-13 11:49:05.875   702   861 D WifiDataStall: rx tput in kbps: 11000
+11-13 11:49:05.875   702   861 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+11-13 11:49:05.875   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:05.875   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:05.875   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:05.875   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:05.875   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:05.875   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:05.875   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:05.875   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:05.876   702   861 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 390774912 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+11-13 11:49:05.876   702   861 D WifiScoreCard: txRate: 8 txSpeed: 1
+11-13 11:49:05.876   702   861 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1178530643 RSSI -50 txSpeed 1
+11-13 11:49:05.876   702   861 D WifiClientModeImpl[11500:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=7.8, 0.0, 0.0 rx=6.6 bcn=0 [on:0 tx:0 rx:0 period:3003] from screen [on:0 period:-725783852] score=60
+11-13 11:49:06.067  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+11-13 11:49:06.245  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.account.workaccount.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+11-13 11:49:06.356  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.gmscompliance.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+11-13 11:49:06.362  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+11-13 11:49:06.467   702  1512 I WifiService: getWifiEnabledState uid=10147 state=3
+11-13 11:49:06.468   702   867 D ConnectivityService: reportNetworkConnectivity(100, false) by 10147
+11-13 11:49:06.468  1031  2197 D NetworkMonitor/100: Forcing reevaluation for UID 10147. Dns signal count: 0
+11-13 11:49:06.470   488  3510 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+11-13 11:49:06.470   488  3510 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742b08211ef0
+11-13 11:49:06.470   488  3511 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+11-13 11:49:06.470   488  3511 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742af821a5d0
+11-13 11:49:06.472   488  3512 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+11-13 11:49:06.472   488  3512 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742b08213bd0
+11-13 11:49:06.472  1031  3509 D NetworkMonitor/100: PROBE_DNS connectivitycheck.gstatic.com 3ms OK 142.251.150.120,2001:4860:4826:7800::
+11-13 11:49:06.473   488  3513 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+11-13 11:49:06.473   488  3513 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742b4820f010
+11-13 11:49:06.473   488  3514 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+11-13 11:49:06.473   488  3515 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+11-13 11:49:06.473   488  3515 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742b08211ef0
+11-13 11:49:06.473   488  3516 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-13 11:49:06.473   488  3515 I resolv  : doQuery: rcode=0, ancount=1, return value=75
+11-13 11:49:06.473   488  3516 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742b08213bd0
+11-13 11:49:06.473   488  3516 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+11-13 11:49:06.476  1031  3508 D NetworkMonitor/100: PROBE_DNS www.google.com 7ms OK 142.251.150.119,142.251.155.119,142.251.156.119,142.251.157.119,142.251.154.119,142.251.152.119,142.251.151.119,142.251.153.119,2001:4860:4827:7700::,2001:4860:4826:7700::,2001:4860:482b:7700::,2001:4860:4828:7700::,2001:4860:4829:7700::,2001:4860:482a:7700::,2001:4860:482d:7700::,2001:4860:482c:7700::
+11-13 11:49:06.477   488  3517 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+11-13 11:49:06.477   488  3518 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+11-13 11:49:06.477   488  3518 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742af821a5d0
+11-13 11:49:06.477   488  3519 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-13 11:49:06.477   488  3518 I resolv  : doQuery: rcode=0, ancount=8, return value=256
+11-13 11:49:06.477   488  3519 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742b4820f010
+11-13 11:49:06.477   488  3519 I resolv  : doQuery: rcode=0, ancount=8, return value=160
+11-13 11:49:06.555  1681  1681 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.blockstore.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+11-13 11:49:06.778   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:06.778   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:06.778   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10135} in 1ms
+11-13 11:49:06.778   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:06.778   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:06.778   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20135} in 0ms
+11-13 11:49:06.787  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.nearby.presence.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+11-13 11:49:06.816  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+11-13 11:49:06.892  1681  1681 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.checkin.START xflg=0x4 pkg=com.google.android.gms }
+11-13 11:49:06.957  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.findmydevice.spot.service.locationreport.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+11-13 11:49:06.963  1681  1681 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.credential.manager.service.zeroparty.checkup.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+11-13 11:49:06.966  1681  1681 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+11-13 11:49:06.994  1031  3509 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=521ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Fri, 13 Nov 2026 11:49:12 GMT], X-Android-Received-Millis=[1794570546994], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1794570546725]}
+11-13 11:49:07.034  1031  3508 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=557ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Fri, 13 Nov 2026 11:49:12 GMT], X-Android-Received-Millis=[1794570547034], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1794570546995]}
+11-13 11:49:07.035  1031  3507 D NetworkMonitor/100: isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=567ms
+11-13 11:49:07.036   702   867 D ConnectivityService: [100 WIFI] validation passed
+11-13 11:49:07.125  1681  1681 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+11-13 11:49:07.426  1681  1681 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+11-13 11:49:07.501  2170  2170 I BugleDataModel: ActionExecutorImpl: ACTION_EXECUTE_QUEUED_FixupMessageStatusOnStartupAction
+11-13 11:49:07.501  2170  2458 I BugleDataModel: ExecuteActionRunnable: running action FixupMessageStatusOnStartupAction
+11-13 11:49:07.502  2170  2170 I BugleDataModel: ActionExecutorImpl: ACTION_EXECUTE_QUEUED_ProcessPendingMessagesAction
+11-13 11:49:07.506  1681  1681 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+11-13 11:49:07.515  2170  2445 W BugleDataModel: 0 fallback attempts are cancelled or failed, with 8 and APP_RESTART
+11-13 11:49:07.516  2170  2458 I BugleDataModel: FixupMessageStatusOnStartupAction: sendFailedCnt: 0, downloadFailedCnt: 0, partsProcessingFailedCnt: 0
+11-13 11:49:07.520  2170  2170 I BugleDataModel: ActionExecutorImpl: ACTION_EXECUTE_QUEUED_GenericWorkerQueueAction
+11-13 11:49:07.521  2170  2458 I BugleConnectivity: removeConnectivityStateListener: ConnectivityStateListener not found for subId -1.
+11-13 11:49:07.522  2170  2458 I BugleDataModel: PendingMessagesProcessor process from FixupMessageStatusOnStartupAction due to process restarts throttled  with delay 0s with queues smsMessagesToSend:0 mmsMessagesToSend:0 rcsMessagesToSend:0 rcsFTMessagesToSend:0 messagesToDownload:0
+11-13 11:49:07.523  2170  2458 I BugleDataModel: Cleared next retry time for channel: sms_send 
+11-13 11:49:07.523  2170  2458 I BugleDataModel: Cleared next retry time for channel: mms_send 
+11-13 11:49:07.523  2170  2458 I BugleDataModel: Cleared next retry time for channel: mms_download 
+11-13 11:49:07.523  2170  2458 I BugleDataModel: Cleared next retry time for channel: rcs_send 
+11-13 11:49:07.523  2170  2458 I BugleDataModel: Cleared next retry time for channel: rcs_ft_upload 
+11-13 11:49:07.523  2170  2458 I BugleDataModel: Cleared next retry time for channel: rcs_ft_download 
+11-13 11:49:07.523  2170  2458 I BugleDataModel: Cleared next retry time for channel: cloud_sync_send 
+11-13 11:49:07.523  2170  2458 I BugleDataModel: Cleared next retry time for channel: cloud_sync_attachment_download 
+11-13 11:49:07.523  2170  2458 I BugleDataModel: ExecuteActionRunnable: running action ProcessPendingMessagesAction
+11-13 11:49:07.524  2170  2458 I BugleConnectivity: removeConnectivityStateListener: ConnectivityStateListener not found for subId -1.
+11-13 11:49:07.525  2170  2458 I BugleDataModel: PendingMessagesProcessor process from ProcessPendingMessagesAction due to scheduled processing  with delay 0s with queues smsMessagesToSend:0 mmsMessagesToSend:0 rcsMessagesToSend:0 rcsFTMessagesToSend:0 messagesToDownload:0
+11-13 11:49:07.525  2170  2458 I BugleDataModel: ExecuteActionRunnable: running action GenericWorkerQueueAction
+11-13 11:49:07.525  2170  2458 I BugleDataModel: ActionExecutorImpl: ACTION_BACKGROUND_QUEUED_GenericWorkerQueueAction
+11-13 11:49:07.526  2170  2323 I BugleJobs: GenericWorkerQueueAction: Bailing early, no work found, no failed work found
+11-13 11:49:07.526  2170  2323 I BugleDataModel: ActionExecutorImpl: ACTION_RESPONSE_QUEUED_GenericWorkerQueueAction
+11-13 11:49:07.535  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.time.trustedtime.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+11-13 11:49:07.536  2170  2170 I BugleDataModel: ActionExecutorImpl: ACTION_EXECUTE_QUEUED_SelfParticipantsRefreshAction
+11-13 11:49:07.536  2170  2458 I BugleDataModel: ExecuteActionRunnable: running action SelfParticipantsRefreshAction
+11-13 11:49:07.536  2170  2458 I BugleDataModel: ActionExecutorImpl: ACTION_BACKGROUND_QUEUED_SelfParticipantsRefreshAction
+11-13 11:49:07.537  2170  2694 I BugleDataModel: ParticipantFullRefresh: Start participant refresh. refreshMode: SELF_ONLY
+11-13 11:49:07.537  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.time.trustedtime.singleuserapi.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentSingleUserInternalApiService }
+11-13 11:49:07.538  2170  2694 I BugleDataModel: SubscriptionsTracker#refreshSelfParticipantList([1])
+11-13 11:49:07.541  2170  2694 I Bugle   : getRawTelephonyPhoneNumber redacted-pii[12-chars] [CONTEXT sub_id=1 ]
+11-13 11:49:07.542  2170  2694 I Bugle   : SubscriptionUtils.getCanonicalForSelf: self=redacted-pii[12-chars], country=US [CONTEXT sub_id=1 ]
+11-13 11:49:07.545  2170  2694 I Bugle   : getRawTelephonyPhoneNumber redacted-pii[12-chars] [CONTEXT sub_id=1 ]
+11-13 11:49:07.547  1681  1681 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+11-13 11:49:07.549  2170  2694 I Bugle   : getRawTelephonyPhoneNumber redacted-pii[12-chars] [CONTEXT sub_id=1 ]
+11-13 11:49:07.549  2170  2694 I Bugle   : SubscriptionUtils.getCanonicalForSelf: self=redacted-pii[12-chars], country=US [CONTEXT sub_id=1 ]
+11-13 11:49:07.551  2170  2694 I BugleSelfIdentity: Phone number for MyIdentity 6070c15c-989e-4243-b183-99f663c9de2e does not change [CONTEXT sub_id=1 icc_id="89860318640220133897" messaging_identity="redacted-pii[12-chars]" rcs_provisioning_id="redacted-pii[0-chars]" ]
+11-13 11:49:07.553  2170  2694 I Bugle   : getRawTelephonyPhoneNumber redacted-pii[12-chars] [CONTEXT sub_id=1 ]
+11-13 11:49:07.556  2170  2694 I BugleDataModel: SubscriptionsTracker bindToTrackingMap bound participants: [ParticipantId=1 subId=-1, ParticipantId=2 subId=1]
+11-13 11:49:07.556  2170  2694 I BugleDataModel: set orderedRowIdAndTokenPairs: [rowId=2 subId= 1 token=6070c15c-989e-4243-b183-99f663c9de2e, rowId=1 subId= -1 token=d9a5e49e-8c76-4ed0-8e92-36e0ca1d6f08]
+11-13 11:49:07.560  2170  2445 I BugleDataModel: SubscriptionsTracker bindToTrackingMap bound participants: [ParticipantId=1 subId=-1, ParticipantId=2 subId=1]
+11-13 11:49:07.563  2170  2694 I Bugle   : getRawTelephonyPhoneNumber redacted-pii[12-chars] [CONTEXT sub_id=1 ]
+11-13 11:49:07.563  2170  2694 I Bugle   : SubscriptionUtils.getCanonicalForSelf: self=redacted-pii[12-chars], country=US [CONTEXT sub_id=1 ]
+11-13 11:49:07.573  2170  2694 I Bugle   : getRawTelephonyPhoneNumber redacted-pii[12-chars] [CONTEXT sub_id=1 ]
+11-13 11:49:07.573  2170  2694 I Bugle   : SubscriptionUtils.getCanonicalForSelf: self=redacted-pii[12-chars], country=US [CONTEXT sub_id=1 ]
+11-13 11:49:07.578  2170  2694 I BugleDataModel: ParticipantFullRefresh: Number of participants refreshed: 0
+11-13 11:49:07.580  2170  2694 I BugleDataModel: ActionExecutorImpl: ACTION_RESPONSE_QUEUED_SelfParticipantsRefreshAction
+11-13 11:49:07.582   488   550 I netd    : tetherGetStats() -> {[]} <0.16ms>
+11-13 11:49:07.583  2170  2323 I Bugle   : getRawTelephonyPhoneNumber redacted-pii[12-chars] [CONTEXT sub_id=1 ]
+11-13 11:49:07.583  2170  2323 I Bugle   : SubscriptionUtils.getCanonicalForSelf: self=redacted-pii[12-chars], country=US [CONTEXT sub_id=1 ]
+11-13 11:49:07.584  2170  2323 I BugleSelfIdentity: Phone number for MyIdentity 6070c15c-989e-4243-b183-99f663c9de2e does not change [CONTEXT sub_id=1 icc_id="89860318640220133897" messaging_identity="redacted-pii[12-chars]" rcs_provisioning_id="redacted-pii[0-chars]" ]
+11-13 11:49:07.749   945   945 D wpa_supplicant: nl80211: Drv Event 64 (NL80211_CMD_NOTIFY_CQM) received for wlan0
+11-13 11:49:07.749   945   945 D wpa_supplicant: nl80211: Beacon loss event
+11-13 11:49:07.749   945   945 D wpa_supplicant: wlan0: Event BEACON_LOSS (53) received
+11-13 11:49:07.749   945   945 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+11-13 11:49:07.930   702  1605 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-13 11:49:08.004  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.nearby.fastpair.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+11-13 11:49:08.004  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.contextmanager.service.ContextManagerService.START xflg=0x4 pkg=com.google.android.gms }
+11-13 11:49:08.167  1713  2551 W abht    : (REDACTED) [%s] response code: %d
+11-13 11:49:08.342   702   740 I ActivityManager: Waited long enough for: ServiceRecord{f424e84 u0 com.android.settings/.SettingsDumpService c:com.android.settings}
+11-13 11:49:08.360  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pseudonymous.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+11-13 11:49:08.573   702   796 D OomAdjuster: Not killing cached processes
+11-13 11:49:08.842  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START xflg=0x4 pkg=com.google.android.gms }
+11-13 11:49:08.878   702   861 D WifiClientModeImpl[11500:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2447 RxLinkSpeed=2
+11-13 11:49:08.878   702   861 D WifiDataStall: tx tput in kbps: 11000
+11-13 11:49:08.878   702   861 D WifiDataStall: rx tput in kbps: 11000
+11-13 11:49:08.878   702   861 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+11-13 11:49:08.878   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:08.878   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:08.878   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:08.878   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:08.878   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:08.878   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:08.878   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:08.878   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:08.878   702   861 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 390774912 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+11-13 11:49:08.878   702   861 D WifiScoreCard: txRate: 9 txSpeed: 2
+11-13 11:49:08.878   702   861 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1178530643 RSSI -50 txSpeed 2
+11-13 11:49:08.878   702   861 D WifiClientModeImpl[11500:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=2 tx=8.7, 0.0, 0.0 rx=7.9 bcn=0 [on:0 tx:0 rx:0 period:3002] from screen [on:0 period:-725780850] score=60
+11-13 11:49:08.943   488  2418 I resolv  :  SSL_connect returned -1 with mark 0xf0064
+11-13 11:49:08.943   488  2418 W resolv  : SSL_connect ssl error =5, mark 0xf0064: Connection refused
+11-13 11:49:08.943   488  2418 W resolv  : TLS Handshake failed
+11-13 11:49:08.944   488  2418 W resolv  : query failed
+11-13 11:49:08.944   488  2418 W resolv  : validateDnsTlsServer returned 0 for {10.0.2.3/}
+11-13 11:49:08.944   488  2418 W resolv  : Validation failed
+11-13 11:49:08.974  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+11-13 11:49:08.974  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.INTERNAL_IDENTITY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+11-13 11:49:08.982   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:08.983   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:08.983   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10186} in 1ms
+11-13 11:49:08.983   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:08.983   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:08.983   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20186} in 0ms
+11-13 11:49:09.048  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.instantapps.START xflg=0x4 pkg=com.google.android.gms }
+11-13 11:49:09.049  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.trustagent.BridgeApi.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalApiService }
+11-13 11:49:09.258   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:09.258   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:09.258   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10170} in 0ms
+11-13 11:49:09.258   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:09.258   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:09.259   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20170} in 1ms
+11-13 11:49:09.516  1068  1295 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+11-13 11:49:09.777   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:09.777   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:09.777   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10149} in 0ms
+11-13 11:49:09.777   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:09.778   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:09.778   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20149} in 1ms
+11-13 11:49:09.802  1265  1265 I TrustedTime: TrustedTimeMaintenanceTaskService destroyed [CONTEXT service_id=326 ]
+11-13 11:49:09.948   702   806 D ActivityManager: freezing 3270 com.google.android.marvin.talkback
+11-13 11:49:09.949   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:09.949   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:09.949   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10167} in 0ms
+11-13 11:49:09.977   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:09.977   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:09.977   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10154} in 0ms
+11-13 11:49:09.977   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:09.978   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:09.978   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20154} in 1ms
+11-13 11:49:09.996   702   806 D ActivityManager: freezing 3220 com.google.android.accessibility.switchaccess
+11-13 11:49:09.997   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:09.997   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:09.997   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10166} in 1ms
+11-13 11:49:10.170  3468  3468 I CVE58837: TRIGGER_ASSOCIATE importance=400 importanceReasonCode=0
+11-13 11:49:10.171   702  1947 I CDM_CompanionDeviceManagerService: associate() request=AssociationRequest { singleDevice = false, deviceFilters = [], deviceProfile = null, displayName = null, associatedDevice = null, selfManaged = false, forceConfirmation = false, skipRoleGrant = false, packageName = null, userId = 0, deviceProfilePrivilegesDescription = null, creationTime = 1794570550170, skipPrompt = false }, package=u0/poc.cve58837
+11-13 11:49:10.171   702  1947 D CDM_AssociationRequestsProcessor: processNewAssociationRequest() request=AssociationRequest { singleDevice = false, deviceFilters = [], deviceProfile = null, displayName = null, associatedDevice = null, selfManaged = false, forceConfirmation = false, skipRoleGrant = false, packageName = null, userId = 0, deviceProfilePrivilegesDescription = null, creationTime = 1794570550170, skipPrompt = false }, package=u0/poc.cve58837 (uid=10216)
+11-13 11:49:10.171   702  1947 D CDM_PackageUtils: poc.cve58837 is not allowlisted.
+11-13 11:49:10.171  3468  3468 I CVE58837: ASSOCIATE_CALL_RETURNED normally=true
+11-13 11:49:10.172  3468  3468 I CVE58837: CALLBACK_PENDING received=true
+11-13 11:49:10.173   702  1947 I system_server: AssetManager2(0x754cbe071ab8) locale list changing from [] to [en-US]
+11-13 11:49:10.173   702  1947 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10114, packageName = null, attributionTag = null, token = android.os.Binder@49ee6f3, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-13 11:49:10.173   702  1947 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+11-13 11:49:10.173   702  1947 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+11-13 11:49:10.173   702  1947 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+11-13 11:49:10.173   702  1947 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+11-13 11:49:10.173   702  1947 D CompatChangeReporter: Compat change id reported: 358129114; UID 10216; state: ENABLED
+11-13 11:49:10.174   702  1947 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+11-13 11:49:10.174   564   623 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-13 11:49:10.176   702  1947 I ActivityTaskManager: START u0 {xflg=0x4 cmp=com.android.companiondevicemanager/.CompanionAssociationActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 1000 (realCallingUid=10216) (rr=180118024) (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+11-13 11:49:10.176   964  1129 I ndroid.systemui: AssetManager2(0x754cbe06c338) locale list changing from [] to [en-US]
+11-13 11:49:10.176  3468  3468 I CVE58837: INTENT_SENDER_STARTED success=true
+11-13 11:49:10.176   964  1022 V WindowManagerShell: Transition requested (#12): android.os.BinderProxy@b0cd979 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=34 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=poc.cve58837/.MainActivity } baseActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} topActivity=ComponentInfo{com.android.companiondevicemanager/com.android.companiondevicemanager.CompanionAssociationActivity} origActivity=null realActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} numActivities=2 lastActiveTime=41674 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@b51a6be} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{786131f com.android.companiondevicemanager.CompanionAssociationActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=true isActivityStackTransparent=false lastNonFullscreenBounds=Rect(359, 800 - 1081, 2240) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1440, 3040) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 12 }
+11-13 11:49:10.176   702  1947 D CompatChangeReporter: Compat change id reported: 377864165; UID 10114; state: ENABLED
+11-13 11:49:10.176   964  1022 D ShellSplitScreen: logExit: no-op, mLoggerSessionId is null
+11-13 11:49:10.177   964  1130 W ShellStartingWindow: Window background is translucent, fill background with black color
+11-13 11:49:10.177   964  1130 D SplashScreenView: Build android.window.SplashScreenView{5890682 V.E...... ......ID 0,0-0,0}
+11-13 11:49:10.177   964  1130 D SplashScreenView: Icon: view: null drawable: null size: 0
+11-13 11:49:10.177   964  1130 D SplashScreenView: Branding: view: android.view.View{5df9193 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+11-13 11:49:10.177  1076  1076 W SplitSelectStateCtor: Missing session instanceIds
+11-13 11:49:10.177  1076  1076 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+11-13 11:49:10.177   702   734 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10114, packageName = null, attributionTag = null, token = android.os.Binder@49ee6f3, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-13 11:49:10.178   964  1022 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=false, height=704
+11-13 11:49:10.178   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:10.179   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:10.179  3468  3468 D ViewRootImpl: Skipping stats log for color mode
+11-13 11:49:10.180   702   734 W IPCThreadState: Sending oneway calls to frozen process.
+11-13 11:49:10.180   702   734 W IPCThreadState: Sending oneway calls to frozen process.
+11-13 11:49:10.184   491   491 D Zygote  : Forked child process 3523
+11-13 11:49:10.184   702   741 I ActivityManager: Start proc 3523:com.android.companiondevicemanager/u0a114 for next-top-activity {com.android.companiondevicemanager/com.android.companiondevicemanager.CompanionAssociationActivity}
+11-13 11:49:10.184   702   741 I ActivityManager: ProcessObserver broadcast disabled
+11-13 11:49:10.185  2170  2445 I BugleDataModel: ActionExecutorImpl: ACTION_EXECUTE_QUEUED_CountryCodeDetectorAction
+11-13 11:49:10.185  2170  2323 I BugleDataModel: ExecuteActionRunnable: running action CountryCodeDetectorAction
+11-13 11:49:10.185  2170  2323 I BugleDataModel: ActionExecutorImpl: ACTION_BACKGROUND_QUEUED_CountryCodeDetectorAction
+11-13 11:49:10.186  2170  2708 I Bugle   : CountryCodeDetector: updateSmsNetworkCountry from default subscription network country. detected country: us
+11-13 11:49:10.186  2170  2708 I BugleDataModel: ActionExecutorImpl: ACTION_RESPONSE_QUEUED_CountryCodeDetectorAction
+11-13 11:49:10.190   564   564 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-13 11:49:10.198   488   550 I netd    : tetherGetStats() -> {[]} <0.19ms>
+11-13 11:49:10.202  3523  3523 I ondevicemanager: Using CollectorTypeCMC GC.
+11-13 11:49:10.202  3523  3523 W ondevicemanager: Unexpected CPU variant for x86: x86_64.
+11-13 11:49:10.202  3523  3523 W ondevicemanager: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+11-13 11:49:10.203  3523  3523 E ondevicemanager: Not starting debugger since process cannot load the jdwp agent.
+11-13 11:49:10.214   702   731 V WindowManager: Sent Transition (#12) createdAt=11-13 11:49:10.173 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=34 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=poc.cve58837/.MainActivity } baseActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} topActivity=ComponentInfo{com.android.companiondevicemanager/com.android.companiondevicemanager.CompanionAssociationActivity} origActivity=null realActivity=ComponentInfo{poc.cve58837/poc.cve58837.MainActivity} numActivities=2 lastActiveTime=41674 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{5917de5 Task{2445da1 #34 type=standard A=10216:poc.cve58837}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{d18a999 com.android.companiondevicemanager.CompanionAssociationActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=true isActivityStackTransparent=false lastNonFullscreenBounds=Rect(359, 800 - 1081, 2240) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1440, 3040) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 12 }
+11-13 11:49:10.214   702   731 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+11-13 11:49:10.214   702   731 V WindowManager:     info={id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+11-13 11:49:10.214   702   731 V WindowManager:         {WCT{RemoteToken{5917de5 Task{2445da1 #34 type=standard A=10216:poc.cve58837}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=34)/@0xb67994f sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:10.214   702   731 V WindowManager:         {WCT{RemoteToken{72e7b6b Task{b76550d #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x229a7ae sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:10.214   702   731 V WindowManager:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4e77332 showWhenLocked=false})/@0x4918829 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0}
+11-13 11:49:10.214   702   731 V WindowManager:     ]}
+11-13 11:49:10.215   964  2015 V WindowManagerShell: onTransitionReady(transaction=3015067042217)
+11-13 11:49:10.215   964  1022 V WindowManagerShell: onTransitionReady (#12) android.os.BinderProxy@b0cd979: {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+11-13 11:49:10.215   964  1022 V WindowManagerShell:         {m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=34)/@0xbcaaee8 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:10.215   964  1022 V WindowManagerShell:         {m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x6075901 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},
+11-13 11:49:10.215   964  1022 V WindowManagerShell:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4e77332 showWhenLocked=false})/@0x60563a6 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0}
+11-13 11:49:10.215   964  1022 V WindowManagerShell:     ]}
+11-13 11:49:10.215   964  1022 V WindowManagerShell: Playing animation for (#12) android.os.BinderProxy@b0cd979@0
+11-13 11:49:10.215   964  1022 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+11-13 11:49:10.215   964  1022 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=34)/@0xbcaaee8 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x6075901 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4e77332 showWhenLocked=false})/@0x60563a6 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0}]}
+11-13 11:49:10.215   964  1022 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@db2808b windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@ead4568, appThread = android.app.IApplicationThread$Stub$Proxy@15c6d81, debugName = overlayBackTransition }}
+11-13 11:49:10.215   964  1022 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7e1e26, appThread = android.app.IApplicationThread$Stub$Proxy@a469a67, debugName = LauncherToDream }}
+11-13 11:49:10.215   964  1022 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5c55014, appThread = android.app.IApplicationThread$Stub$Proxy@6e160bd, debugName = QuickstepLaunchHome }}
+11-13 11:49:10.215   964  1022 V WindowManagerShell:  Delegate animation for (#12) to null
+11-13 11:49:10.215   964  1022 V WindowManagerShell: start default transition animation, info = {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=34)/@0xbcaaee8 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x6075901 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4e77332 showWhenLocked=false})/@0x60563a6 sb=Rect(0, 0 - 1440, 3040) eb=Rect(0, 0 - 1440, 3040) epz=Point(1440, 3040) d=0}]}
+11-13 11:49:10.216   964  1022 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@50fd194 animAttr=0x13 type=OPEN isEntrance=false
+11-13 11:49:10.216   964  1022 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@60f843d animAttr=0x12 type=OPEN isEntrance=true
+11-13 11:49:10.216   964  1022 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@931a8b3
+11-13 11:49:10.223  3523  3523 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-13 11:49:10.228   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:10.236  3523  3523 D nativeloader: Configuring clns-shared-9 for other apk /system/app/CompanionDeviceManager/CompanionDeviceManager.apk. target_sdk_version=36, uses_libraries=, library_path=/system/app/CompanionDeviceManager/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.android.companiondevicemanager:/system/app/CompanionDeviceManager:/system/lib64:/system_ext/lib64
+11-13 11:49:10.237  3523  3523 I ondevicemanager: AssetManager2(0x754cbe061d98) locale list changing from [] to [en-US]
+11-13 11:49:10.238  3523  3523 V GraphicsEnvironment: Currently set values for:
+11-13 11:49:10.238  3523  3523 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+11-13 11:49:10.239  3523  3523 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+11-13 11:49:10.239  3523  3523 V GraphicsEnvironment: com.android.companiondevicemanager is not listed in per-application setting
+11-13 11:49:10.239  3523  3523 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+11-13 11:49:10.239  3523  3523 V GraphicsEnvironment: com.android.companiondevicemanager is not listed in ANGLE allowlist or settings, returning default
+11-13 11:49:10.239  3523  3523 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+11-13 11:49:10.245   702  1023 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+11-13 11:49:10.248   702   795 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-13 11:49:10.248   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:10.248   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:10.248   702   795 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-13 11:49:10.248   702   795 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-13 11:49:10.248   702   795 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-13 11:49:10.248   702   795 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-13 11:49:10.250  3523  3523 I ondevicemanager: AssetManager2(0x754cbe060df8) locale list changing from [] to [en-US]
+11-13 11:49:10.251  3523  3538 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+11-13 11:49:10.255  3523  3523 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+11-13 11:49:10.267  3523  3523 D CompatChangeReporter: Compat change id reported: 377864165; UID 10114; state: ENABLED
+11-13 11:49:10.268  3523  3523 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+11-13 11:49:10.273  3523  3523 D CDM_CompanionDeviceActivity: initUI(), request=AssociationRequest { singleDevice = false, deviceFilters = [], deviceProfile = null, displayName = null, associatedDevice = null, selfManaged = false, forceConfirmation = false, skipRoleGrant = false, packageName = poc.cve58837, userId = 0, deviceProfilePrivilegesDescription = null, creationTime = 1794570550170, skipPrompt = false }
+11-13 11:49:10.277  3523  3523 D CompatChangeReporter: Compat change id reported: 376561342; UID 10114; state: ENABLED
+11-13 11:49:10.278  3523  3523 D CDM_CompanionDeviceActivity: initUiForDeviceDiscovery() single-device=false, profile=null
+11-13 11:49:10.294  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+11-13 11:49:10.295   702  1947 W ActivityTaskManager: takeTaskSnapshot: taskId=30 not found or not visible
+11-13 11:49:10.297   702  1943 W ActivityTaskManager: takeTaskSnapshot: taskId=33 not found or not visible
+11-13 11:49:10.303  3523  3538 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+11-13 11:49:10.304  3523  3538 I EGL_emulation: Opening libGLESv2_emulation.so
+11-13 11:49:10.309  3523  3538 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-13 11:49:10.310   488   550 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.19ms>
+11-13 11:49:10.311   488   552 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.02ms>
+11-13 11:49:10.311   488   552 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.03ms>
+11-13 11:49:10.312   488   552 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.01ms>
+11-13 11:49:10.315  3523  3523 W HWUI    : Unknown dataspace 0
+11-13 11:49:10.305     0     0 I servicemanager: Caller(pid=3523,uid=10114,sid=u:r:platform_app:s0:c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+11-13 11:49:10.316     0     0 I servicemanager: Caller(pid=3523,uid=10114,sid=u:r:platform_app:s0:c512,c768) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+11-13 11:49:10.320     0     0 I servicemanager: Caller(pid=3523,uid=10114,sid=u:r:platform_app:s0:c512,c768) Found mapper/ranchu in device VINTF manifest.
+11-13 11:49:10.339   702  1512 I WifiService: getVerboseLoggingLevel uid=10114
+11-13 11:49:10.340  3523  3523 D CDM_CompanionDeviceDiscoveryService: startDiscovery() request=AssociationRequest { singleDevice = false, deviceFilters = [], deviceProfile = null, displayName = null, associatedDevice = null, selfManaged = false, forceConfirmation = false, skipRoleGrant = false, packageName = poc.cve58837, userId = 0, deviceProfilePrivilegesDescription = null, creationTime = 1794570550170, skipPrompt = false }
+11-13 11:49:10.340  3523  3523 D CDM_CompanionDeviceDiscoveryService: registerReceiver(BluetoothDevice.ACTION_FOUND)
+11-13 11:49:10.342  1044  1056 I BluetoothAdapterServiceBinder: startDiscovery: from uid/pid=10114/3523
+11-13 11:49:10.344  1044  1212 I bt_bta_sd: system/bta/dm/bta_dm_device_search.cc:780 bta_dm_search_sm_execute: state:BTA_DM_SEARCH_IDLE, event:BTA_DM_API_SEARCH_EVT[0x0]
+11-13 11:49:10.344  1044  1212 W bluetooth: system/stack/btm/btm_inq.cc:1031 btm_clr_inq_result_flt: Memory being reset multiple times
+11-13 11:49:10.345  3523  3523 D CDM_CompanionDeviceDiscoveryService: registerReceiver(WifiManager.SCAN_RESULTS_AVAILABLE_ACTION)
+11-13 11:49:10.346  1044  1212 E bt_btm_ble: system/stack/btm/btm_ble_gap.cc:1493 btm_ble_scan_filt_param_cfg_evt: tBTM_STATUS::BTM_ERR_PROCESSING
+11-13 11:49:10.348   702  1943 I WifiService: startScan uid=10114
+11-13 11:49:10.349  3523  3523 D CDM_CompanionDeviceDiscoveryService: BLEScanner.startScan
+11-13 11:49:10.349   702   865 I WifiScanningService: Registering listener= com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@1a4593b uid=1000 packageName=com.android.companiondevicemanager workSource=WorkSource{1000}
+11-13 11:49:10.349   702   865 I WifiScanningService: start scan: ClientInfo[uid=1000, package=com.android.companiondevicemanager, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@1a4593b] package com.android.companiondevicemanager AttributionTag null
+11-13 11:49:10.349   702   865 I WifiScanningService: addSingleScanRequest: ClientInfo[uid=1000, package=com.android.companiondevicemanager, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@1a4593b],WorkSource{10114 com.android.companiondevicemanager}, ScanSettings {  type:LOW LATENCY band:24Ghz & 5Ghz (DFS incl) & 6Ghz & 60Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 rnrSetting:0 6GhzPscOnlyEnabled:true channels:[  ]  } 
+11-13 11:49:10.349   702   865 D WifiScanningService: replySucceeded onSuccess
+11-13 11:49:10.349  3523  3523 D CompatChangeReporter: Compat change id reported: 386727721; UID 10114; state: ENABLED
+11-13 11:49:10.349  3523  3523 D BluetoothAdapter: isLeEnabled(): ON
+11-13 11:49:10.349   702   861 D WifiScanRequestProxy: Scan request succeeded
+11-13 11:49:10.350  1044  1212 E bt_btu_hcif: system/stack/btu/btu_hcif.cc:990 btu_hcif_hdl_command_complete: Command complete for opcode:0x2042 should not be handled here
+11-13 11:49:10.352  1044  1212 E bt_btu_hcif: system/stack/btu/btu_hcif.cc:990 btu_hcif_hdl_command_complete: Command complete for opcode:0x2041 should not be handled here
+11-13 11:49:10.352  1044  1246 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:135 RegisterScanner: in shim layer, UUID=16f4af91-f5e1-4f7f-9f83-9755409647b8
+11-13 11:49:10.353  3523  3535 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
+11-13 11:49:10.353  1044  1212 E bt_btu_hcif: system/stack/btu/btu_hcif.cc:990 btu_hcif_hdl_command_complete: Command complete for opcode:0x2042 should not be handled here
+11-13 11:49:10.354  1044  1225 I AdapterProperties: Callback:discoveryStateChangeCallback with state:1
+11-13 11:49:10.355   945   945 D wpa_supplicant: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan0
+11-13 11:49:10.355   945   945 D wpa_supplicant: wlan0: nl80211: Scan trigger
+11-13 11:49:10.355   945   945 D wpa_supplicant: wlan0: Event SCAN_STARTED (47) received
+11-13 11:49:10.355   945   945 D wpa_supplicant: wlan0: External program started a scan
+11-13 11:49:10.360  1044  1236 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:236 ScanFilterEnable: in shim layer
+11-13 11:49:10.361  1044  1236 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:180 ScanFilterParamSetup: in shim layer, clientIf=2
+11-13 11:49:10.361  1044  1236 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:147 Scan: in shim layer stopped
+11-13 11:49:10.361  1044  1217 I bluetooth: system/gd/hci/le_address_manager.cc:278 unregister_client: Client unregistered
+11-13 11:49:10.361  1044  1217 I bluetooth: system/gd/hci/le_address_manager.cc:293 unregister_client: Cancelled address rotation alarm
+11-13 11:49:10.362  1044  1236 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:311 SetScanParameters: in shim layer, scannerId1m=2, scannerIdCoded=0
+11-13 11:49:10.362  1044  1236 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:147 Scan: in shim layer started
+11-13 11:49:10.362  1044  1217 I bluetooth: system/gd/hci/le_scanning_manager.cc:601 stop_scan: Scanning already stopped, return!
+11-13 11:49:10.362  1044  1217 I bluetooth: system/gd/hci/le_address_manager.cc:576 GetNextPrivateAddressIntervalRange: client=LeAddressManager, nonwake=8m23s, wake=14m18s
+11-13 11:49:10.362  1044  1217 I bluetooth: system/gd/hci/le_address_manager.cc:259 register_client: Scheduled address rotation for first client registered
+11-13 11:49:10.362  1044  1217 I bluetooth: system/gd/hci/le_address_manager.cc:263 register_client: Client registered
+11-13 11:49:10.363   702  1943 D CoreBackPreview: Window{2d4cd27 u0 com.android.companiondevicemanager/com.android.companiondevicemanager.CompanionAssociationActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2084222, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+11-13 11:49:10.373   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:10.373   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:10.373   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10112} in 1ms
+11-13 11:49:10.374   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:10.374   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:10.374   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20112} in 0ms
+11-13 11:49:10.376   564   832 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10114 pid=0
+11-13 11:49:10.376   564   832 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10114 => denied (198 us)
+11-13 11:49:10.376   564   832 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10114 pid=0
+11-13 11:49:10.376   564   832 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10114 => denied (352 us)
+11-13 11:49:10.376   564   623 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10114 pid=3523
+11-13 11:49:10.376   564   832 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10114 pid=0
+11-13 11:49:10.376   564   623 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10114 => denied (776 us)
+11-13 11:49:10.376   564   832 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10114 => denied (494 us)
+11-13 11:49:10.377   564   623 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10114 pid=3523
+11-13 11:49:10.377   564   623 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10114 => denied (331 us)
+11-13 11:49:10.453  1681  1681 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.audit.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+11-13 11:49:10.518   964  1022 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#12) android.os.BinderProxy@b0cd979@0
+11-13 11:49:10.519   702   731 V WindowManager: Finish Transition (#12): created at 11-13 11:49:10.173 collect-started=0.029ms request-sent=2.269ms started=3.464ms ready=40.069ms sent=40.707ms commit=24.664ms finished=345.569ms
+11-13 11:49:10.521   964  1022 V WindowManagerShell: Track 0 became idle
+11-13 11:49:10.521   964  1022 V WindowManagerShell: All active transition animations finished
+11-13 11:49:10.522  1076  1076 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-13 11:49:10.522  1076  1076 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+11-13 11:49:10.522  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.tapandpay.service.BIND dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+11-13 11:49:10.596   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:10.596   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:10.596   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10109} in 0ms
+11-13 11:49:10.596   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:10.596   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:10.597   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20109} in 1ms
+11-13 11:49:10.646   702  1512 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10114 pid=0
+11-13 11:49:10.646   702  1512 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10114 => denied (112 us)
+11-13 11:49:10.646   702  1512 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10114 pid=0
+11-13 11:49:10.646   702  1512 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10114 => denied (19 us)
+11-13 11:49:10.646   702  1512 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10114 pid=0
+11-13 11:49:10.646   702  1512 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10114 => denied (17 us)
+11-13 11:49:10.650   702   731 I ActivityTaskManager: Displayed com.android.companiondevicemanager/.CompanionAssociationActivity for user 0: +474ms
+11-13 11:49:10.661  1076  1076 D BaseDepthController: setSurface:
+11-13 11:49:10.661  1076  1076 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+11-13 11:49:10.661  1076  1076 D BaseDepthController: 	mBaseSurface: null
+11-13 11:49:10.662  1076  1076 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+11-13 11:49:10.662  1076  1076 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+11-13 11:49:10.662  1076  1076 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:4)
+11-13 11:49:10.662  1076  1076 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:1)
+11-13 11:49:10.662  1076  1076 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:34)
+11-13 11:49:10.663  1076  1076 D StatsLog: LAUNCHER_ONSTOP
+11-13 11:49:10.663  1076  1076 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+11-13 11:49:10.664   702  1512 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+11-13 11:49:10.664   702   913 D BackgroundInstallControlService: Package event received: 0
+11-13 11:49:10.676  1076  1084 W System  : A resource failed to call release. 
+11-13 11:49:10.676  1076  1084 W System  : A resource failed to call release. 
+11-13 11:49:10.676  1076  1084 W System  : A resource failed to call release. 
+11-13 11:49:10.678   702   824 I ImeTracker: com.android.companiondevicemanager:2372077b: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-13 11:49:10.679  3523  3523 D InsetsController: hide(ime(), fromIme=false)
+11-13 11:49:10.679  3523  3523 I ImeTracker: com.android.companiondevicemanager:2372077b: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-13 11:49:10.679  1445  1445 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+11-13 11:49:10.680   702  1023 I ImeTracker: system_server:e4807878: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-13 11:49:10.681  1445  1445 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-13 11:49:10.681  1445  1445 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.android.companiondevicemanager, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-13 11:49:10.682   702   734 I ImeTracker: system_server:e4807878: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: EmojiCompatManager.getEmojiCompatIfLoaded():343 EmojiCompat.init() was never called.
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: java.lang.IllegalStateException: EmojiCompat is not initialized. Please call EmojiCompat.init() first
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at asx.p(PG:6)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at axb.b(PG:13)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at jnr.b(PG:2)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at jnr.c(PG:4)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at jnr.f(PG:3)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at jnx.c(PG:3)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at kif.cz(PG:47)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at lhl.run(PG:1025)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at jaf.execute(PG:12)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at nco.v(PG:13)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at lhn.m(PG:96)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at lhn.k(PG:25)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at kgn.onStartInput(PG:250)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3521)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.startInput(InputMethodService.java:879)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:908)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at android.os.Looper.loopOnce(Looper.java:248)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at android.os.Looper.loop(Looper.java:338)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at java.lang.reflect.Method.invoke(Native Method)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+11-13 11:49:10.682  1445  1445 I EmojiCompatManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+11-13 11:49:10.682  1445  1445 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-13 11:49:10.682   702  1023 W PackageConfigPersister: App-specific configuration not found for packageName: com.android.companiondevicemanager and userId: 0
+11-13 11:49:10.918  2729  2739 V ClearcutMetricXmitter: Transmission is done.
+11-13 11:49:10.919  2729  2739 V ClearcutMetricXmitter: Transmission is done.
+11-13 11:49:10.936   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:10.936   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:10.936   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10133} in 1ms
+11-13 11:49:10.937   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:10.938   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:10.938   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20133} in 1ms
+11-13 11:49:11.198  1265  1265 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+11-13 11:49:11.668   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:11.668   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:11.669   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10140} in 1ms
+11-13 11:49:11.669   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:11.669   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:11.669   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20140} in 1ms
+11-13 11:49:11.705   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:11.706   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:11.706   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10196} in 1ms
+11-13 11:49:11.706   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:11.706   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:11.706   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20196} in 0ms
+11-13 11:49:11.880   702   861 D WifiClientModeImpl[11500:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2447 RxLinkSpeed=2
+11-13 11:49:11.880   702   861 D WifiDataStall: tx tput in kbps: 11000
+11-13 11:49:11.880   702   861 D WifiDataStall: rx tput in kbps: 11000
+11-13 11:49:11.880   702   861 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+11-13 11:49:11.880   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:11.880   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:11.880   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:11.880   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:11.881   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:11.881   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:11.881   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:11.881   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:11.881   702   861 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 390774912 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+11-13 11:49:11.881   702   861 D WifiScoreCard: txRate: 4 txSpeed: 2
+11-13 11:49:11.882   702   861 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1178530643 RSSI -50 txSpeed 2
+11-13 11:49:11.882   702   861 D WifiClientModeImpl[11500:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=2 tx=3.2, 0.0, 0.0 rx=3.1 bcn=0 [on:0 tx:0 rx:0 period:3004] from screen [on:0 period:-725777846] score=60
+11-13 11:49:11.913   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:11.914   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:11.914   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10195} in 1ms
+11-13 11:49:11.914   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:11.914   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:11.914   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20195} in 0ms
+11-13 11:49:12.102   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:12.103   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:12.103   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10139} in 1ms
+11-13 11:49:12.103   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:12.103   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:12.103   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20139} in 0ms
+11-13 11:49:12.168   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:12.169   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:12.169   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10132} in 1ms
+11-13 11:49:12.169   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:12.169   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:12.169   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20132} in 0ms
+11-13 11:49:12.883   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:12.884   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:12.884   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10159} in 1ms
+11-13 11:49:12.884   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:12.884   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:12.884   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20159} in 0ms
+11-13 11:49:13.027   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:13.027   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:13.027   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10136} in 1ms
+11-13 11:49:13.027   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:13.027   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:13.027   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={20136} in 0ms
+11-13 11:49:13.180   702  1605 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-13 11:49:13.593   702   739 D OomAdjuster: Not killing cached processes
+11-13 11:49:13.621   702   806 D ActivityManager: freezing 3233 com.google.android.gms.ui
+11-13 11:49:13.622   702   806 D ActivityManager: freezing 2811 com.google.android.gms.unstable
+11-13 11:49:13.917  1713  1963 I aetz    : (REDACTED) Assistant special experience changed to %s.
+11-13 11:49:14.150   945   945 D wpa_supplicant: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan0
+11-13 11:49:14.150   945   945 D wpa_supplicant: wlan0: nl80211: New scan results available
+11-13 11:49:14.150   945   945 D wpa_supplicant: nl80211: Scan probed for SSID ''
+11-13 11:49:14.150   945   945 D wpa_supplicant: nl80211: Scan included frequencies: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467 2472 2484 5180 5200 5220 5240 5260 5280 5300 5320 5500 5520 5540 5560 5580 5600 5620 5640 5660 5680 5700 5745 5765 5785 5805 5825
+11-13 11:49:14.150   945   945 D wpa_supplicant: wlan0: Event SCAN_RESULTS (3) received
+11-13 11:49:14.150   945   945 D wpa_supplicant: nl80211: Received scan results (1 BSSes)
+11-13 11:49:14.150   945   945 D wpa_supplicant: nl80211: Scan results indicate BSS status with 00:13:10:85:fe:01 as associated
+11-13 11:49:14.150   945   945 D wpa_supplicant: wlan0: BSS: Start scan result update 3
+11-13 11:49:14.150   945   945 D wpa_supplicant: BSS: last_scan_res_used=1/32
+11-13 11:49:14.150   945   945 D wpa_supplicant: wlan0: New scan results available (own=0 ext=1)
+11-13 11:49:14.150   945   945 D wpa_supplicant: wlan0: Do not use results from externally requested scan operation for network selection
+11-13 11:49:14.150   945   945 D wpa_supplicant: p2p-dev-wlan0: Updating scan results from sibling
+11-13 11:49:14.150   945   945 D wpa_supplicant: nl80211: Received scan results (1 BSSes)
+11-13 11:49:14.150   945   945 D wpa_supplicant: p2p-dev-wlan0: BSS: Start scan result update 3
+11-13 11:49:14.150   945   945 D wpa_supplicant: BSS: last_scan_res_used=1/32
+11-13 11:49:14.150   945   945 D wpa_supplicant: p2p-dev-wlan0: New scan results available (own=0 ext=1)
+11-13 11:49:14.150   945   945 D wpa_supplicant: p2p-dev-wlan0: Do not use results from externally requested scan operation for network selection
+11-13 11:49:14.150   702  1023 D WifiNl80211Manager: Scan result ready event
+11-13 11:49:14.150   702  1023 D WifiNative: Scan result ready event
+11-13 11:49:14.151   702   865 D WifiNl80211Manager: get 1 scan results from wificond
+11-13 11:49:14.151   702   865 D WifiNative: get 1 scan results from wificond
+11-13 11:49:14.151   702   865 I WifiScanningService: singleScanResults: ClientInfo[uid=1000, package=com.android.companiondevicemanager, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@1a4593b],results=1
+11-13 11:49:14.151   702   865 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@2d0f6e3],results=1
+11-13 11:49:14.151   702   865 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@6e86a5e],results=1
+11-13 11:49:14.151   702   865 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@5d52a96],results=1
+11-13 11:49:14.151   702   865 I WifiScanningService: singleScanResults listener: ClientInfo[uid=10144, package=com.google.android.gms, attributionTag=network_location_provider, android.net.wifi.IWifiScannerListener$Stub$Proxy@fbe3e41],results=1
+11-13 11:49:14.152   702   865 I WifiScanningService: Unregistering listener= com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@1a4593b uid=1000 packageName=com.android.companiondevicemanager workSource=WorkSource{1000}
+11-13 11:49:14.152  1265  2528 I WifiScanner: onFullResults
+11-13 11:49:14.153   702   861 D WifiScanRequestProxy: Scan results received
+11-13 11:49:14.153   702   861 D WifiScanRequestProxy: Received 1 scan results
+11-13 11:49:14.153   702   861 D WifiHealthMonitor:  2G scanResult count: 1, Above2g scanResult count: 0
+11-13 11:49:14.153   702   861 V WifiConfigManager: getSavedNetworkFromScanResult Found "AndroidWifi"NONE for AndroidWifi[[ESS]]
+11-13 11:49:14.154   702  1023 I WifiService: getScanResults uid=10185
+11-13 11:49:14.154   702  1947 I WifiService: getScanResults uid=10185
+11-13 11:49:14.155   702  1941 I WifiService: getScanResults uid=10114
+11-13 11:49:14.155   702   861 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+11-13 11:49:14.155   702   861 V WifiConnectivityManager: Clearing blocklist for REASON_FRAMEWORK_DISCONNECT_FAST_RECONNECT
+11-13 11:49:14.155   702   861 V WifiConnectivityManager: AllSingleScanListener onResults: start network selection
+11-13 11:49:14.156   702   861 V WifiConfigManager: getSavedNetworkFromScanResult Found "AndroidWifi"NONE for AndroidWifi[[ESS]]
+11-13 11:49:14.156   702   861 D WifiNetworkSelector: Current connected network: 0
+11-13 11:49:14.156   702   861 D WifiNetworkSelector: wlan0: Current connected network already sufficient. Skip network selection.
+11-13 11:49:14.156   702   861 V WifiLastResortWatchdog: updateAvailableNetworks: size = 0
+11-13 11:49:14.156   702   861 V WifiLastResortWatchdog: mWatchdogFeatureEnabled: true
+11-13 11:49:14.156   702   861 V WifiLastResortWatchdog: mWatchdogAllowedToTrigger: true
+11-13 11:49:14.156   702   861 V WifiLastResortWatchdog: mRecentAvailableNetworks: 1
+11-13 11:49:14.156   702   861 V WifiLastResortWatchdog:  00:13:10:85:fe:01: "AndroidWifi" HasEverConnected: true, Failures: {Assoc: 0, Auth: 0, Dhcp: 0}, Age: 2
+11-13 11:49:14.156   702   861 V WifiLastResortWatchdog: mSsidFailureCount:
+11-13 11:49:14.156   702   861 V WifiLastResortWatchdog: "AndroidWifi": 1, HasEverConnected: true, Failures: {Assoc: 0, Auth: 0, Dhcp: 0}
+11-13 11:49:14.156   702   861 V WifiConnectivityManager: AllSingleScanListener:  No candidates
+11-13 11:49:14.158  3523  3523 I CDM_CompanionDeviceDiscoveryService: onDeviceFound() (Wi-Fi) 00:13:10:85:fe:01 'AndroidWifi' - New device.
+11-13 11:49:14.209   488   552 I netd    : tetherGetStats() -> {[]} <2.51ms>
+11-13 11:49:14.460   702   806 D ActivityManager: freezing 1991 com.android.imsserviceentitlement
+11-13 11:49:14.461   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:14.462   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:14.462   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10131} in 1ms
+11-13 11:49:14.483   702   806 D ActivityManager: freezing 1353 com.google.android.cellbroadcastreceiver
+11-13 11:49:14.484   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-13 11:49:14.484   702   867 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-13 11:49:14.484   702   867 D InetDiagMessage: Destroyed live tcp sockets for uids={10208} in 1ms
+11-13 11:49:14.884   702   861 D WifiClientModeImpl[11500:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+11-13 11:49:14.885   702   861 D WifiDataStall: tx tput in kbps: 11000
+11-13 11:49:14.885   702   861 D WifiDataStall: rx tput in kbps: 11000
+11-13 11:49:14.885   702   861 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+11-13 11:49:14.885   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:14.885   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:14.885   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:14.885   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:14.885   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:14.885   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:14.885   702   861 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+11-13 11:49:14.885   702   861 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+11-13 11:49:14.885   702   861 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 390774912 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+11-13 11:49:14.885   702   861 D WifiScoreCard: txRate: 2 txSpeed: 1
+11-13 11:49:14.885   702   861 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1178530643 RSSI -50 txSpeed -1
+11-13 11:49:14.886   702   861 D WifiClientModeImpl[11500:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=1.1, 0.0, 0.0 rx=1.1 bcn=0 [on:0 tx:0 rx:0 period:3004] from screen [on:0 period:-725774842] score=60
+11-13 11:49:15.071     0     0 I logd    : logdr: UID=2000 GID=2000 PID=3550 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
